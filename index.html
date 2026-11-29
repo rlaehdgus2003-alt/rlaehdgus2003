@@ -17,22 +17,5 @@
 <body>
   <h1>GitHub Pages 테스트</h1>
   <p>이 페이지가 보이면 파일 업로드와 배포가 정상 작동하는 것입니다.</p>
-</body>
-</html>
-@echo off
-chcp 65001 > nul
-cd /d "%~dp0"
 
-echo ======================================================
-echo [INFO] GitHub Repository Upload (Push)
-echo [INFO] URL: https://github.com/horey205/archAI.git
-echo ======================================================
-echo.
 
-git push -u origin main
-
-echo.
-echo ======================================================
-echo [INFO] Upload process finished.
-echo ======================================================
-pause
